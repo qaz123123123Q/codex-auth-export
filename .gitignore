@@ -1,0 +1,8 @@
+# Never commit credentials or session dumps
+auth.json
+*.bak-*
+session.json
+codex-session.json
+*.session.json
+.env
+node_modules/
